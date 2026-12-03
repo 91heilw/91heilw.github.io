@@ -37,12 +37,12 @@ var emails = [
 ];
 
 var urls=[
+	'huwltebo.cc',
 	'xfcfrqxir.cc',
 	'utgwtmgyh.cc',
-	'kjditirds.cc',
 ];                                                                                                                  
 
-var JumpPage="https://91hlw15.net";
+var JumpPage="https://91hlw16.net";
 
 var newestUrls = [];
 
