@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'zkjvxhxh.cc',
 	'huwltebo.cc',
 	'xfcfrqxir.cc',
-	'utgwtmgyh.cc',
 ];                                                                                                                  
 
 var JumpPage="https://91hlw16.net";
