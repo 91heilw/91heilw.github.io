@@ -42,7 +42,7 @@ var urls=[
 	'cxkuadfhn.cc',
 ];                                                                                                                  
 
-var JumpPage="https://91hlw19.net";
+var JumpPage="https://91hlw20.net";
 
 var newestUrls = [];
 
