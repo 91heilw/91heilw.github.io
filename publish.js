@@ -42,7 +42,7 @@ var urls=[
 	'viigdcggrc.cc',
 ];                                                                                                                  
 
-var JumpPage="https://91hlw20.net";
+var JumpPage="https://91hlw21.net";
 
 var newestUrls = [];
 
